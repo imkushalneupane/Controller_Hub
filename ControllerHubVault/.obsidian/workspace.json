@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "94db1540193ecaf2",
+    "type": "split",
+    "children": [
+      {
+        "id": "0c9c54a964d71a7e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f6e1444017d9c48",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Diagrams/01 - High Level System Architecture.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "01 - High Level System Architecture.excalidraw"
+            }
+          },
+          {
+            "id": "c0bfe0f48fec0117",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "6469760892bcf817",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 - Lifecycle & State Machine.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02 - Lifecycle & State Machine"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e7d0f8cb720bf741",
+    "type": "split",
+    "children": [
+      {
+        "id": "3317ddac5b3fdce2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9303c59eda60635a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "bac8ce60d12f1cd2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2bc4f0218989f428",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c6ae92b310a72571",
+    "type": "split",
+    "children": [
+      {
+        "id": "3de2012b9f08fb92",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ec3c8c50e3351719",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "2257e99e22e4cd9c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "df7857a6a8b11482",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "377038b9f2ee1b16",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9ca09586883daa6f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c0bfe0f48fec0117",
+  "lastOpenFiles": [
+    "03 - Hardware & Polling Engine.md",
+    "Diagrams/01 - High Level System Architecture.excalidraw.md",
+    "Diagrams/02 - State Machine & Power Lifecycle.excalidraw.md",
+    "02 - Lifecycle & State Machine.md",
+    "04 - Input Processing & Desktop Mapping.md",
+    "05 - Controls & Chord Reference.md",
+    "06 - GUI, GDI+ HUD & Config.md",
+    "Diagrams/03 - Input Processing Pipeline.excalidraw.md",
+    "01 - System Architecture Overview.md",
+    "00 - Controller Hub Home.md",
+    "Welcome.md",
+    "Diagrams"
+  ]
+}
